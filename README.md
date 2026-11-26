@@ -89,6 +89,6 @@ I'm actively looking for SWE roles where I can work on real-time systems, develo
 
 - ✉️ `sudarshan.programmer@gmail.com`
 - 🔗 [linkedin.com/in/sudarshan-a-3412b5325](https://www.linkedin.com/in/sudarshan-a-dev)
-- 📄 [Resume](https://drive.google.com/file/d/1POXxkX2uvnkeyDM_ApFXeJB4b-AKqamd/view?usp=sharing)
+- 📄 [Resume](https://drive.google.com/file/d/1CLp-cfy8nzOOAEQh5mYgB6AnY_CcW_gz/view?usp=sharing)
 
 > *If you're a recruiter or hiring manager — my resume has everything you need. My projects are live and runnable, not just demo videos.*
